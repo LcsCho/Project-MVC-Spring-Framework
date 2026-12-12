@@ -56,13 +56,4 @@
   - 회원 마이페이지 내 프로필 설정
 
 ### ERD 주소
-- <[https://www.erdcloud.com/d/oLhBPQncamq3NzHsP](https://www.erdcloud.com/d/KBNLWBxvnQvdXvwj3)>
-
-### Figma 주소
-- <https://www.figma.com/file/NWqvue42bu15qccv5TlUYp/FinalProject_MVC?type=design&node-id=0-1&mode=design&t=K3aORdGCWYIUzEeh-0>
-
-### Miro 주소
-- <https://miro.com/welcomeonboard/eG5QcEF6Z3EzN0gwNldJWXYzMWUxVjNVenBZTU1NNFZQYWltM2lBeXY3TkdFRWVNdW9COWFnRG1zYTJsSEdGTXwzNDU4NzY0NTYwOTc3MDMwNjg2fDI=?share_link_id=55488513316>
-
-### 📌스토리 보드
-- <https://onedrive.live.com/edit?id=F4E70B878E15BF2C!2844&resid=F4E70B878E15BF2C!2844&ithint=file%2cpptx&nav=eyJzSWQiOjI3NCwiY0lkIjozMTM4MDU1MzY5fQ&authkey=!AJiiVWfNiVxQ29o&wdo=2&cid=f4e70b878e15bf2c>
+- <https://www.erdcloud.com/d/KBNLWBxvnQvdXvwj3>
